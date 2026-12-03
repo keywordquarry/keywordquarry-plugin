@@ -1,7 +1,7 @@
 {
   "name": "keywordquarry",
   "displayName": "KeywordQuarry",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Amazon US keyword and product research from Amazon's own weekly search data, with two skills: find keyword opportunities in your niche, and find keywords gaining momentum in your niche.",
   "author": {
     "name": "Woodforge Labs LLC",
@@ -11,7 +11,7 @@
   "homepage": "https://keywordquarry.com",
   "repository": "https://github.com/keywordquarry/keywordquarry-plugin",
   "keywords": ["amazon", "amazon-seller", "keyword-research", "product-research", "brand-analytics", "ecommerce"],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://keywordquarry.com/help/connect-ai",
   "supportUrl": "https://keywordquarry.com/contact",
   "privacyPolicyUrl": "https://keywordquarry.com/privacy",
