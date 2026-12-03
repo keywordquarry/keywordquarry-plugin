@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "keywordquarry": {
+      "type": "http",
+      "url": "https://keywordquarry.com/api/mcp"
+    }
+  }
+}
