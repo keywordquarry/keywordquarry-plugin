@@ -15,8 +15,8 @@ There is no question beyond the niche. The steps: the niche, five searches, each
 
 ## Before you start
 
-1. **The KeywordQuarry tools.** This skill needs the KeywordQuarry connector: `get_research_guide`, `list_custom_categories`, `resolve_categories` and `search_keywords`. Some apps show the names with a prefix. If the tools are missing, tell the member that KeywordQuarry is not connected in this chat, point them to https://keywordquarry.com/help/connect-ai and stop. Do not answer from memory or from the web instead.
-2. **The research guide.** Call `get_research_guide` once per conversation, before any search. It is the connector's own reference on metrics, category rules, limits and saving, kept current on the server. This skill adds the method. Where a server limit or a field definition stated here differs from the guide, use the guide's.
+1. **The KeywordQuarry tools.** This skill needs the KeywordQuarry connector: `list_custom_categories`, `resolve_categories` and `search_keywords`. Some apps show the names with a prefix. If the tools are missing, tell the member that KeywordQuarry is not connected in this chat, point them to https://keywordquarry.com/help/connect-ai and stop. Do not answer from memory or from the web instead.
+2. **The data week.** Every answer of `search_keywords` carries the current data week as `provenance.datasetWeek`. Use that date wherever this skill says the data week.
 
 ## Rules of the report
 

@@ -1,8 +1,8 @@
 {
   "name": "keywordquarry",
   "displayName": "KeywordQuarry",
-  "version": "1.0.3",
-  "description": "Amazon US keyword and product research from Amazon's own weekly search data, with two skills: find keyword opportunities in your niche, and find keywords gaining momentum in your niche.",
+  "version": "1.0.4",
+  "description": "Amazon US keyword and product research from Amazon's own weekly search data, with four skills for your niche: keyword opportunities, keywords gaining momentum, title gaps, and new products that are already selling.",
   "author": {
     "name": "Woodforge Labs LLC",
     "email": "support@keywordquarry.com",
